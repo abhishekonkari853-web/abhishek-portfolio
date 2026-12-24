@@ -11,12 +11,15 @@
 <body>
 
 <header class="header">
-  <a class="logo" href="#home">AO<span>.</span></a>
-  <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation">☰</button>
+  <a class="logo" href="index.html">AO<span>.</span></a>
+
+  <button class="menu-toggle" id="menuToggle"
+          aria-label="Toggle navigation">☰</button>
+
   <nav id="navigation">
-    <a href="#home" class="nav-link active">Home</a>
-    <a href="#resume" class="nav-link">Resume</a>
-    <a href="#biodata" class="nav-link">Biodata</a>
+    <a href="index.html" class="nav-link active">Home</a>
+    <a href="resume.html" class="nav-link">Resume</a>
+    <a href="biodata.html" class="nav-link">Biodata</a>
     <a href="#contact" class="nav-link">Contact</a>
   </nav>
 </header>
@@ -28,7 +31,9 @@
 
     <div class="hero-text">
       <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+
       <h1>Hello, I'm <span>Abhishek Onkari</span></h1>
+
       <h2>Computer Science Engineering Student</h2>
 
       <p class="intro">
@@ -38,172 +43,36 @@
       </p>
 
       <div class="actions">
-        <a class="button primary" href="#resume">View Resume</a>
-        <a class="button outline" href="#biodata">View Biodata</a>
+        <a class="button primary" href="resume.html">
+          View Resume
+        </a>
+
+        <a class="button outline" href="biodata.html">
+          View Biodata
+        </a>
       </div>
     </div>
 
-    <!-- ONLY ONE HOME PHOTO - NO BLANK PLACEHOLDER -->
+    <!-- PROFILE PHOTO -->
     <div class="profile-card">
       <img class="profile-photo"
            src="profile.jpg"
            alt="Abhishek profile photo">
+
       <h3>Abhishek Onkari</h3>
       <p>Computer Science Engineering</p>
     </div>
 
   </section>
 
-  <!-- RESUME SECTION -->
-  <section id="resume" class="section content-section">
-    <p class="eyebrow">MY PROFESSIONAL PROFILE</p>
-    <h2 class="section-title">Resume</h2>
-
-    <div class="paper">
-
-      <div class="paper-heading">
-        <div>
-          <h2>Abhishek Onkari</h2>
-          <p>Computer Science Engineering Student</p>
-        </div>
-
-        <p class="contact-line">
-          Gadag, Karnataka<br>
-          Email:
-          <a href="mailto:abhishekonkari853@gmail.com">
-            abhishekonkari853@gmail.com
-          </a><br>
-          Phone:
-          <a href="tel:7892863296">7892863296</a>
-        </p>
-      </div>
-
-      <h3>Career Objective</h3>
-      <p>
-        To develop my technical skills and gain practical
-        experience in computer science.
-      </p>
-
-      <h3>Education</h3>
-      <p>
-        <strong>B.E. – Computer Science Engineering</strong><br>
-        MMEC, Belagavi | 5th Semester
-      </p>
-
-      <h3>Technical Skills</h3>
-      <ul>
-        <li>HTML</li>
-        <li>CSS</li>
-        <li>JavaScript</li>
-        <li>Python</li>
-        <li>MySQL</li>
-      </ul>
-
-      <h3>Academic Project</h3>
-      <p>
-        <strong>AgriCollect</strong><br>
-        A farmer-to-buyer marketplace website that connects
-        farmers directly with customers.
-      </p>
-
-      <h3>Languages</h3>
-      <p>Kannada, English and Hindi</p>
-
-      <button class="button primary" onclick="printSection('resume')">
-        Download Resume PDF
-      </button>
-
-    </div>
-  </section>
-
-  <!-- BIODATA SECTION -->
-  <section id="biodata" class="section content-section">
-    <p class="eyebrow">PERSONAL INFORMATION</p>
-    <h2 class="section-title">Biodata</h2>
-
-    <div class="paper">
-
-      <div class="biodata-photo">
-        <img src="profile.jpg"
-             alt="Abhishek profile photo"
-             class="profile-photo">
-      </div>
-
-      <h2>Personal Details</h2>
-
-      <table>
-        <tr>
-          <th>Name</th>
-          <td>Abhishek Onkari</td>
-        </tr>
-
-        <tr>
-          <th>Date of Birth</th>
-          <td>16 / 06 / 2006</td>
-        </tr>
-
-        <tr>
-          <th>Address</th>
-          <td>Gadag, Karnataka</td>
-        </tr>
-
-        <tr>
-          <th>Qualification</th>
-          <td>B.E. Computer Science Engineering</td>
-        </tr>
-
-        <tr>
-          <th>College</th>
-          <td>MMEC, Belagavi</td>
-        </tr>
-
-        <tr>
-          <th>Semester</th>
-          <td>5th Semester</td>
-        </tr>
-
-        <tr>
-          <th>Skills</th>
-          <td>HTML, CSS, JavaScript, Python, MySQL</td>
-        </tr>
-
-        <tr>
-          <th>Languages</th>
-          <td>Kannada, English, Hindi</td>
-        </tr>
-
-        <tr>
-          <th>Email</th>
-          <td>abhishekonkari853@gmail.com</td>
-        </tr>
-
-        <tr>
-          <th>Phone</th>
-          <td>7892863296</td>
-        </tr>
-      </table>
-
-      <h3>Declaration</h3>
-      <p>
-        I hereby declare that the above information is true
-        to the best of my knowledge.
-      </p>
-
-      <p><strong>Signature:</strong> Abhi</p>
-
-      <button class="button primary" onclick="printSection('biodata')">
-        Download Biodata PDF
-      </button>
-
-    </div>
-  </section>
-
   <!-- CONTACT SECTION -->
   <section id="contact" class="section content-section">
+
     <p class="eyebrow">GET IN TOUCH</p>
     <h2 class="section-title">Contact Me</h2>
 
     <div class="paper">
+
       <p>
         Email:
         <a href="mailto:abhishekonkari853@gmail.com">
@@ -217,28 +86,21 @@
       </p>
 
       <p>Location: Gadag, Karnataka</p>
+
     </div>
+
   </section>
 
 </main>
 
 <footer>
-  <p>© <span id="year"></span> Abhishek Onkari | All Rights Reserved</p>
+  <p>
+    © <span id="year"></span> Abhishek Onkari |
+    All Rights Reserved
+  </p>
 </footer>
 
 <script src="script.js"></script>
-
-<script>
-  function printSection(sectionId) {
-    const section = document.getElementById(sectionId);
-    const originalContent = document.body.innerHTML;
-
-    document.body.innerHTML = section.outerHTML;
-    window.print();
-    document.body.innerHTML = originalContent;
-    location.reload();
-  }
-</script>
 
 </body>
 </html>
