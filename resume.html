@@ -2,66 +2,188 @@
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <title>Abhishek Onkari - Resume</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Abhishek Onkari | Resume</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        .document-section {
+            padding: 50px 20px;
+        }
+
+        .resume-paper {
+            max-width: 850px;
+            margin: auto;
+            padding: 40px;
+            background: white;
+            border-radius: 12px;
+            box-shadow: 0 5px 25px #0001;
+        }
+
+        .resume-heading {
+            text-align: center;
+            border-bottom: 3px solid #102b50;
+            padding-bottom: 20px;
+            margin-bottom: 25px;
+        }
+
+        .resume-heading h1 {
+            font-size: 34px;
+        }
+
+        .resume-heading p {
+            color: #64748b;
+        }
+
+        .resume-paper h2 {
+            color: #245b91;
+            font-size: 20px;
+            border-bottom: 1px solid #dce5ef;
+            padding-bottom: 6px;
+            margin: 22px 0 12px;
+        }
+
+        .resume-paper p,
+        .resume-paper li {
+            margin-bottom: 8px;
+        }
+
+        .resume-paper ul {
+            padding-left: 25px;
+        }
+
+        .resume-contact {
+            text-align: center;
+            margin-top: 12px;
+        }
+
+        .resume-contact a {
+            color: #245b91;
+            text-decoration: none;
+        }
+
+        .print-button {
+            display: block;
+            margin: 25px auto;
+            padding: 12px 25px;
+            background: #102b50;
+            color: white;
+            border: none;
+            border-radius: 7px;
+            cursor: pointer;
+        }
+
+        @media print {
+            .header, .footer, .print-button {
+                display: none !important;
+            }
+
+            body {
+                background: white;
+            }
+
+            .document-section {
+                padding: 0;
+            }
+
+            .resume-paper {
+                box-shadow: none;
+                border-radius: 0;
+                max-width: 100%;
+            }
+        }
+
+        @media(max-width:600px) {
+            .resume-paper {
+                padding: 22px;
+            }
+        }
+    </style>
 </head>
+
 <body>
 
 <header class="header">
-  <a class="logo" href="index.html">AO<span>.</span></a>
-  <nav>
-    <a href="index.html">Home</a>
-    <a href="biodata.html">Biodata</a>
-  </nav>
+    <nav class="navbar">
+        <a href="index.html" class="logo">AO.</a>
+
+        <ul class="nav-links">
+            <li><a href="index.html">Home</a></li>
+            <li><a href="resume.html">Resume</a></li>
+            <li><a href="biodata.html">Biodata</a></li>
+        </ul>
+    </nav>
 </header>
 
-<main class="section content-section">
-  <div class="paper" id="resume">
+<main class="document-section">
 
-    <div class="paper-heading">
-      <div>
-        <h1>Abhishek Onkari</h1>
-        <p>Computer Science Engineering Student</p>
-      </div>
-      <img src="profile.jpg" alt="Profile Photo"
-           class="profile-photo">
+    <div class="resume-paper">
+
+        <div class="resume-heading">
+            <h1>Abhishek Onkari</h1>
+            <p>Computer Science Engineering Student</p>
+
+            <div class="resume-contact">
+                <p>Gadag, Karnataka</p>
+                <p>Email: abhishekonkari853@gmail.com</p>
+                <p>Phone: 7892863296</p>
+                <p>
+                    GitHub:
+                    <a href="https://github.com/abhishekonkari853-web"
+                       target="_blank">
+                        github.com/abhishekonkari853-web
+                    </a>
+                </p>
+            </div>
+        </div>
+
+        <h2>Career Objective</h2>
+        <p>
+            To develop my technical skills and gain practical
+            experience in computer science.
+        </p>
+
+        <h2>Education</h2>
+        <p><strong>B.E. Computer Science Engineering</strong></p>
+        <p>MMEC, Belagavi</p>
+        <p>5th Semester</p>
+
+        <h2>Technical Skills</h2>
+        <ul>
+            <li>HTML</li>
+            <li>CSS</li>
+            <li>JavaScript</li>
+            <li>Python</li>
+            <li>MySQL</li>
+        </ul>
+
+        <h2>Projects</h2>
+        <p><strong>AgriCollect</strong></p>
+        <p>
+            A farmer marketplace website that connects farmers
+            directly with buyers and provides agricultural
+            product information and market prices.
+        </p>
+
+        <h2>Languages</h2>
+        <ul>
+            <li>Kannada</li>
+            <li>English</li>
+            <li>Hindi</li>
+        </ul>
+
     </div>
 
-    <p>Gadag, Karnataka</p>
-    <p>Email: abhishekonkari853@gmail.com</p>
-    <p>Phone: 7892863296</p>
-
-    <h3>Career Objective</h3>
-    <p>To develop my technical skills and gain practical experience in computer science.</p>
-
-    <h3>Education</h3>
-    <p><strong>B.E. Computer Science Engineering</strong></p>
-    <p>MMEC, Belagavi | 5th Semester</p>
-
-    <h3>Technical Skills</h3>
-    <ul>
-      <li>HTML</li>
-      <li>CSS</li>
-      <li>JavaScript</li>
-      <li>Python</li>
-      <li>MySQL</li>
-    </ul>
-
-    <h3>Academic Project</h3>
-    <p><strong>AgriCollect</strong></p>
-    <p>A farmer-to-buyer marketplace website connecting farmers directly with customers.</p>
-
-    <h3>Languages</h3>
-    <p>Kannada, English and Hindi</p>
-
-    <button class="button primary" onclick="window.print()">
-      Download Resume PDF
+    <button class="print-button" onclick="window.print()">
+        Download Resume PDF
     </button>
 
-  </div>
 </main>
+
+<footer class="footer">
+    <p>© 2026 Abhishek Onkari. All Rights Reserved.</p>
+</footer>
 
 </body>
 </html>
