@@ -1,129 +1,105 @@
-```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-    <meta charset="UTF-8">
-    <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Abhishek Onkari | Biodata</title>
-    <link rel="stylesheet" href="style.css">
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Abhishek Onkari | Biodata</title>
+<link rel="stylesheet" href="style.css">
 
-    <style>
-        .document-section {
-            padding: 50px 20px;
-        }
+<style>
+* {
+    box-sizing: border-box;
+}
 
-        .bio-paper {
-            max-width: 850px;
-            margin: auto;
-            padding: 40px;
-            background: white;
-            border-radius: 12px;
-            box-shadow: 0 5px 25px #0001;
-        }
+body {
+    background: #e8eef5;
+    font-family: Arial, sans-serif;
+    color: #243247;
+}
 
-        .bio-heading {
-            text-align: center;
-            color: #102b50;
-            border-bottom: 3px solid #102b50;
-            padding-bottom: 20px;
-            margin-bottom: 25px;
-        }
+.bio-container {
+    width: 210mm;
+    min-height: 297mm;
+    max-width: calc(100% - 30px);
+    margin: 35px auto;
+    padding: 18mm;
+    background: white;
+    box-shadow: 0 5px 25px #0002;
+}
 
-        .bio-heading h1 {
-            font-size: 32px;
-        }
+.bio-heading {
+    text-align: center;
+    border-bottom: 3px solid #102b50;
+    padding-bottom: 15px;
+}
 
-        .bio-photo {
-            display: block;
-            width: 125px;
-            height: 145px;
-            object-fit: cover;
-            border-radius: 10px;
-            margin: 0 auto 15px;
-        }
+.bio-heading h1 {
+    color: #102b50;
+    font-size: 26px;
+    margin: 8px 0;
+}
 
-        .bio-paper h2 {
-            color: #245b91;
-            font-size: 20px;
-            margin: 22px 0 12px;
-        }
+.bio-heading p {
+    color: #64748b;
+}
 
-        .bio-table {
-            width: 100%;
-            border-collapse: collapse;
-        }
+.bio-photo {
+    width: 105px;
+    height: 120px;
+    object-fit: cover;
+    border-radius: 8px;
+    display: block;
+    margin: auto;
+}
 
-        .bio-table th,
-        .bio-table td {
-            border: 1px solid #dce5ef;
-            padding: 12px;
-            text-align: left;
-        }
+.bio-container h2 {
+    color: #245b91;
+    font-size: 18px;
+    margin: 22px 0 12px;
+}
 
-        .bio-table th {
-            width: 35%;
-            background: #eaf3ff;
-            color: #102b50;
-        }
+.bio-table {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 14px;
+}
 
-        .declaration {
-            margin-top: 30px;
-        }
+.bio-table th,
+.bio-table td {
+    border: 1px solid #dce5ef;
+    padding: 9px;
+    text-align: left;
+}
 
-        .signature {
-            margin-top: 40px;
-            text-align: right;
-        }
+.bio-table th {
+    width: 35%;
+    background: #eaf3ff;
+    color: #102b50;
+}
 
-        .print-button {
-            display: block;
-            margin: 25px auto;
-            padding: 12px 25px;
-            background: #102b50;
-            color: white;
-            border: none;
-            border-radius: 7px;
-            cursor: pointer;
-        }
+.declaration {
+    margin-top: 25px;
+    font-size: 14px;
+}
 
-        @media print {
-            .header, .footer, .print-button {
-                display: none !important;
-            }
+.signature {
+    text-align: right;
+    margin-top: 35px;
+    font-size: 14px;
+}
 
-            body {
-                background: white;
-            }
+.print-button {
+    display: block;
+    margin: 20px auto 35px;
+    padding: 12px 25px;
+    background: #102b50;
+    color: white;
+    border: none;
+    border-radius: 6px;
+    cursor: pointer;
+    font-size: 15px;
+}
 
-            .document-section {
-                padding: 0;
-            }
-
-            .bio-paper {
-                box-shadow: none;
-                border-radius: 0;
-                max-width: 100%;
-            }
-        }
-
-        @media(max-width:600px) {
-            .bio-paper {
-                padding: 20px;
-            }
-
-            .bio-table th,
-            .bio-table td {
-                padding: 8px;
-            }
-        }
-    </style>
-</head>
-
-<body>
-
-<header class="header">
-    <nav class="navbar">
-        <a href="index.html" class="logo">AO.</a>
-
-        <ul class="nav-links">
-            <li><a href="index
+@media(max-width:600px) {
+    .bio-container {
+        padding
