@@ -1,128 +1,83 @@
+```html
 <!DOCTYPE html>
 <html lang="en">
 <head>
-  <meta charset="UTF-8">
-  <meta name="viewport" content="width=device-width, initial-scale=1.0">
-  <meta name="description" content="Personal portfolio, resume and biodata of Abhishek Onkari.">
-  <title>Abhishek Onkari | Portfolio</title>
-  <link rel="stylesheet" href="style.css">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Personal portfolio, resume and biodata of Abhishek Onkari.">
+    <title>Abhishek Onkari | Portfolio</title>
+    <link rel="stylesheet" href="style.css">
 </head>
-
 <body>
 
-<header class="header">
-  <a class="logo" href="index.html">AO<span>.</span></a>
+    <header class="header">
+        <nav class="navbar">
+            <a href="index.html" class="logo">AO.</a>
 
-  <button class="menu-toggle" id="menuToggle"
-          aria-label="Toggle navigation">☰</button>
+            <ul class="nav-links">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="resume.html">Resume</a></li>
+                <li><a href="biodata.html">Biodata</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
 
-  <nav id="navigation">
-    <a href="index.html" class="nav-link active">Home</a>
-    <a href="resume.html" class="nav-link">Resume</a>
-    <a href="biodata.html" class="nav-link">Biodata</a>
-    <a href="#contact" class="nav-link">Contact</a>
-  </nav>
-</header>
+    <section class="hero" id="home">
+        <div class="hero-content">
+            <h1>Hello, I'm Abhishek Onkari</h1>
+            <h2>Computer Science Engineering Student</h2>
 
-<main>
+            <p>
+                Welcome to my personal portfolio website.
+                Explore my resume, biodata, skills and projects.
+            </p>
 
-  <!-- HOME SECTION -->
-  <section id="home" class="hero section">
+            <a href="resume.html" class="btn">View Resume</a>
+            <a href="biodata.html" class="btn">View Biodata</a>
+        </div>
 
-    <div class="hero-text">
-      <p class="eyebrow">WELCOME TO MY PORTFOLIO</p>
+        <div class="hero-image">
+            <img src="profile.jpg" alt="Abhishek profile photo">
+        </div>
+    </section>
 
-      <h1>Hello, I'm <span>Abhishek Onkari</span></h1>
+    <section class="about" id="about">
+        <h2>About Me</h2>
+        <p>
+            I am a Computer Science Engineering student at MMEC,
+            Belagavi. I am interested in web development and
+            learning new technologies.
+        </p>
+    </section>
 
-      <h2>Computer Science Engineering Student</h2>
+    <section class="contact" id="contact">
+        <h2>Contact Me</h2>
 
-      <p class="intro">
-        I am interested in web development and programming.
-        This website presents my resume, biodata, education
-        and technical skills.
-      </p>
+        <p>Email: abhishekonkari853@gmail.com</p>
+        <p>Location: Gadag, Karnataka</p>
 
-      <div class="actions">
-        <a class="button primary" href="resume.html">
-          View Resume
-        </a>
+        <p>
+            GitHub:
+            <a href="https://github.com/abhishekonkari853-web"
+               target="_blank"
+               rel="noopener noreferrer">
+                Visit My GitHub Profile
+            </a>
+        </p>
+    </section>
 
-        <a class="button outline" href="biodata.html">
-          View Biodata
-        </a>
-      </div>
-    </div>
+    <footer class="footer">
+        <p>© 2026 Abhishek Onkari. All Rights Reserved.</p>
 
-    <!-- PROFILE PHOTO -->
-    <div class="profile-card">
-      <img class="profile-photo"
-           src="profile.jpg"
-           alt="Abhishek profile photo">
-
-      <h3>Abhishek Onkari</h3>
-      <p>Computer Science Engineering</p>
-    </div>
-
-  </section>
-
-  <!-- CONTACT SECTION -->
-  <section id="contact" class="section content-section">
-
-    <p class="eyebrow">GET IN TOUCH</p>
-    <h2 class="section-title">Contact Me</h2>
-
-    <div class="paper">
-
-      <p>
-        Email:
-        <a href="mailto:abhishekonkari853@gmail.com">
-          abhishekonkari853@gmail.com
-        </a>
-      </p>
-
-      <p>
-        Phone:
-        <a href="tel:7892863296">
-          7892863296
-        </a>
-      </p>
-
-      <p>Location: Gadag, Karnataka</p>
-
-      <!-- GITHUB ACCOUNT -->
-      <p>
-        GitHub:
         <a href="https://github.com/abhishekonkari853-web"
            target="_blank"
            rel="noopener noreferrer">
-          Visit My GitHub Profile
+            GitHub Profile
         </a>
-      </p>
+    </footer>
 
-    </div>
-
-  </section>
-
-</main>
-
-<!-- FOOTER -->
-<footer>
-  <p>
-    © <span id="year"></span> Abhishek Onkari |
-    All Rights Reserved
-  </p>
-
-  <p>
-    <a href="https://github.com/abhishekonkari853-web"
-       target="_blank"
-       rel="noopener noreferrer">
-      Visit My GitHub
-    </a>
-  </p>
-</footer>
-
-<script src="script.js"></script>
-
+    <script src="script.js"></script>
 </body>
 </html>
 ```
